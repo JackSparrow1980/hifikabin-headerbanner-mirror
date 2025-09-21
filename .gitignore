@@ -1,0 +1,5 @@
+# Ignora file di cache/phpBB e upload generati
+ext/hifikabin/headerbanner/styles/prosilver/theme/images/desktop/*
+ext/hifikabin/headerbanner/styles/prosilver/theme/images/mobile/*
+!ext/hifikabin/headerbanner/styles/prosilver/theme/images/desktop/.gitkeep
+!ext/hifikabin/headerbanner/styles/prosilver/theme/images/mobile/.gitkeep
